@@ -1,0 +1,9 @@
+,C,penalty,solver,criterion,max_depth,min_samples_split,gamma,kernel,n_estimators,max_samples,learning_rate,best_cv_score
+Logistic Regression,1.0,l2,lbfgs,,,,,,,,,0.98125
+Decision Tree,,,,gini,5,2,,,,,,0.975
+SVM,10.0,,,,,,scale,rbf,,,,0.99375
+Random Forest,,,,gini,10,,,,100,,,1.0
+Extra Trees,,,,entropy,10,,,,50,,,1.0
+Bagging,,,,,,,,,100.0,0.5,,1.0
+AdaBoost,,,,,,,,,50.0,,0.5,0.99375
+Gradient Boosting,,,,,3.0,,,,100.0,,0.1,0.996875

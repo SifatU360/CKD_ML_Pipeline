@@ -1,0 +1,9 @@
+,Accuracy,Precision,Recall,F1-Score,AUC
+Decision Tree,1.0,1.0,1.0,1.0,1.0
+SVM,1.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0
+Extra Trees,1.0,1.0,1.0,1.0,1.0
+AdaBoost,1.0,1.0,1.0,1.0,1.0
+Bagging,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,0.9875,0.9804,1.0,0.9901,0.998
+Gradient Boosting,0.9875,1.0,0.98,0.9899,1.0
