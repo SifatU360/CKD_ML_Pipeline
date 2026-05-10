@@ -1,0 +1,23 @@
+Feature,Selection_Count,Correlation,Mutual Information,LASSO,Random Forest,RFE
+sc,5,Yes,Yes,Yes,Yes,Yes
+sg,5,Yes,Yes,Yes,Yes,Yes
+rbc,5,Yes,Yes,Yes,Yes,Yes
+al,5,Yes,Yes,Yes,Yes,Yes
+htn,5,Yes,Yes,Yes,Yes,Yes
+pcv,5,Yes,Yes,Yes,Yes,Yes
+pot,5,Yes,Yes,Yes,Yes,Yes
+dm,5,Yes,Yes,Yes,Yes,Yes
+rbcc,4,No,Yes,Yes,Yes,Yes
+appet,4,Yes,No,Yes,Yes,Yes
+su,4,Yes,Yes,Yes,No,Yes
+pcc,3,Yes,No,Yes,No,Yes
+pc,3,Yes,Yes,No,Yes,No
+ane,3,Yes,No,Yes,No,Yes
+pe,2,Yes,No,No,No,Yes
+age,2,Yes,No,No,Yes,No
+sod,2,No,Yes,No,Yes,No
+wbcc,2,No,Yes,No,Yes,No
+hemo,2,No,Yes,No,Yes,No
+bu,2,No,No,Yes,No,Yes
+bgr,1,No,Yes,No,No,No
+ba,1,No,No,Yes,No,No

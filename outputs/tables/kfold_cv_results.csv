@@ -1,0 +1,9 @@
+,accuracy_mean,accuracy_std,precision_mean,recall_mean,f1_mean,auc_mean
+Random Forest,0.9969,0.0062,0.9951,1.0,0.9975,1.0
+Gradient Boosting,0.9938,0.0077,0.9902,1.0,0.9951,1.0
+Extra Trees,0.9906,0.0077,0.9951,0.99,0.9925,1.0
+SVM,0.9906,0.0077,0.9951,0.99,0.9925,0.9998
+Bagging,0.9906,0.0188,0.986,1.0,0.9928,1.0
+Decision Tree,0.9812,0.0117,0.9951,0.975,0.9847,0.9833
+AdaBoost,0.9812,0.023,1.0,0.97,0.9844,0.9998
+Logistic Regression,0.9781,0.0077,0.99,0.975,0.9824,0.9979

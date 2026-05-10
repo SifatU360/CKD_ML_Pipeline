@@ -1,0 +1,6 @@
+Metric,Dataset 1 CV,Dataset 1 Test,Dataset 2
+Accuracy,0.9812,1.0,0.635
+Precision,0.9951,1.0,0.6382
+Recall,0.975,1.0,0.9922
+F1-Score,0.9847,1.0,0.7768
+AUC,0.9833,1.0,0.4961
